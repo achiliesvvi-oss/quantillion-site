@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quantillion · A family quant company</title>
+<meta name="description" content="We are a family quant company. Here is some art we like.">
+<meta property="og:title" content="Quantillion · A family quant company">
+<meta property="og:description" content="We are a family quant company. Here is some art we like.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#090807">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');if(location.hash.length>1||matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('quick')</script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<canvas id="gallery" aria-hidden="true"></canvas>
+<div id="veil" aria-hidden="true"></div>
+
+<header id="top">
+  <a id="mark" href="#quantillion" aria-label="Quantillion, back to the start">Quantillion</a>
+  <div class="end">
+    <button class="pill glass" id="music" type="button" aria-pressed="false" aria-label="Music: Bach, Goldberg Variations, Aria">
+      <svg class="ring" aria-hidden="true"><rect pathLength="1"/></svg>
+      <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="word">Music</span>
+    </button>
+    <button class="pill solid" id="all" type="button" aria-pressed="false">See them all</button>
+  </div>
+</header>
+
+<!-- One chapter per painting. data-work is the file in art/, data-title and data-by are its label.
+     To change what the site says, edit the words here. -->
+<main id="story">
+  <section class="chapter" id="quantillion" data-work="moneylender" data-title="The Moneylender and His Wife" data-by="Quentin Matsys, 1514" data-rail="Quantillion">
+    <h1>We are a family quant company.<br>Here is some art we like.</h1>
+    <p>Quantillion is private. These are the pictures we keep going back to.</p>
+    <figure><img src="art/moneylender-sm.webp" alt="A man weighs coins at a table while his wife looks up from her book." loading="lazy"></figure>
+  </section>
+
+  <section class="chapter" id="proof" data-work="pacioli" data-title="Portrait of Luca Pacioli" data-by="Attributed to Jacopo de’ Barbari, c. 1495" data-rail="Show the working">
+    <h2>Show the working.</h2>
+    <p>Pacioli published the first printed account of double-entry bookkeeping. Here he is halfway through a proof from Euclid, beside a glass solid half full of water.</p>
+    <figure><img src="art/pacioli-sm.webp" alt="A friar points at a geometric figure on a slate, a glass polyhedron hanging beside him." loading="lazy"></figure>
+  </section>
+
+  <section class="chapter" id="argue" data-work="athens" data-title="The School of Athens" data-by="Raphael, 1509–11" data-rail="Theory and evidence">
+    <h2>Theory points up. Evidence points out.</h2>
+    <p>In the middle, Plato raises a finger to the sky and Aristotle holds his hand out over the ground. They have been having this argument ever since.</p>
+    <figure><img src="art/athens-sm.webp" alt="Philosophers gather on the steps of a great vaulted hall." loading="lazy"></figure>
+  </section>
+
+  <section class="chapter" id="storm" data-work="wave" data-title="The Great Wave off Kanagawa" data-by="Katsushika Hokusai, c. 1831" data-rail="Keep low, keep rowing">
+    <h2>Keep low, keep rowing.</h2>
+    <p>Three boats, one enormous wave, and nobody is standing up. The small hill in the distance is Mount Fuji.</p>
+    <figure><img src="art/wave-sm.webp" alt="A towering wave curls over three rowing boats with Mount Fuji behind." loading="lazy"></figure>
+  </section>
+
+  <section class="chapter" id="signal" data-work="jatte" data-title="A Sunday on La Grande Jatte" data-by="Georges Seurat, 1884–86" data-rail="Signal and noise">
+    <h2>Up close, it is all noise.</h2>
+    <p>Seurat spent two years on dots of colour that mean nothing on their own. Lean in and you lose the picture. Step back and it is Sunday.</p>
+    <figure><img src="art/jatte-sm.webp" alt="Parisians rest on a riverbank, painted entirely in small dots." loading="lazy"></figure>
+  </section>
+
+  <section class="chapter" id="turbulence" data-work="starry" data-title="The Starry Night" data-by="Vincent van Gogh, 1889" data-rail="Turbulence">
+    <h2>Someone measured this sky.</h2>
+    <p>In 2006, physicists compared its swirls of light with the mathematics of turbulent flow, and found a close match. He painted it from memory.</p>
+    <figure><img src="art/starry-sm.webp" alt="A swirling night sky over a small village and a dark cypress." loading="lazy"></figure>
+  </section>
+
+  <section class="chapter" id="table" data-work="cheat" data-title="The Cheat with the Ace of Diamonds" data-by="Georges de La Tour, c. 1636–38" data-rail="Know the table">
+    <h2>Know who else is at the table.</h2>
+    <p>Follow the eyes. Three of these four people know about the cards behind his back. The one in the feathers is about to find out.</p>
+    <figure><img src="art/cheat-sm.webp" alt="A card player slips an ace from behind his back while others exchange glances." loading="lazy"></figure>
+  </section>
+
+  <section class="chapter" id="patience" data-work="astronomer" data-title="The Astronomer" data-by="Johannes Vermeer, 1668" data-rail="Look again">
+    <h2>Look again tomorrow.</h2>
+    <p>One man, one window, one globe of the stars. Most good work looks like this from the outside.</p>
+    <button class="pill glass" id="reframe" type="button">Try another frame</button>
+    <figure><img src="art/astronomer-sm.webp" alt="A man in a blue robe reaches for a celestial globe by a window." loading="lazy"></figure>
+  </section>
+
+  <section class="chapter" id="home" data-work="hunters" data-title="The Hunters in the Snow" data-by="Pieter Bruegel the Elder, 1565" data-rail="Home">
+    <h2>Then everyone goes home.</h2>
+    <p>The hunters have one fox to show for the day, and the whole village is out on the ice. Thank you for looking at our pictures.</p>
+    <p class="fine">Quantillion is a private company. Every painting here is in the public domain, photographed for Wikimedia Commons. The music is Bach’s Goldberg Aria, played by Kimiko Ishizaka.</p>
+    <figure><img src="art/hunters-sm.webp" alt="Hunters and dogs return over a snowy hill above a village skating on frozen ponds." loading="lazy"></figure>
+  </section>
+</main>
+
+<button id="lean" type="button" aria-label="Look closer" aria-pressed="false"></button>
+<aside id="caption" aria-hidden="true"><span class="title"></span><span class="by"></span></aside>
+<nav id="wall" aria-label="All the paintings"></nav>
+<nav id="rail" aria-label="Chapters"></nav>
+<p id="hint" aria-hidden="true"><span class="line"></span>Scroll</p>
+</body>
+</html>
